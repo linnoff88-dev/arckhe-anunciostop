@@ -17,7 +17,7 @@ cada una hace **una** cosa y deja un documento escrito para la siguiente.
 dirigir el plano y auditar antes de publicar. Por eso el sistema sigue siendo útil cuando cambie
 el modelo de moda.
 
-- Guía de uso: `guia/index.html` (publicada en `https://linnoff88-dev.github.io/anunciostop/guia/es/`)
+- Guía de uso: `guia/index.html` (publicada en `https://linnoff88-dev.github.io/arckhe-anunciostop/guia/es/`)
 - Descarga de las skills: [`anuncios-top-skills.zip`](anuncios-top-skills.zip)
 - Plan del curso: [`PLANO-CURSO.md`](PLANO-CURSO.md)
 
@@ -243,7 +243,7 @@ anuncios/
 ## 8. Estructura del repositorio
 
 ```
-anunciostop/
+arckhe-anunciostop/
 ├── README.md                    esta documentación
 ├── PLANO-CURSO.md               plan completo del curso (7 módulos, proyecto-hilo, adaptaciones)
 ├── anuncios-top-skills.zip      las 4 skills listas para descargar
@@ -273,7 +273,7 @@ El plan completo está en [`PLANO-CURSO.md`](PLANO-CURSO.md). Resumen:
 | 6 | Publicar con criterio y aprender con el cuarto anuncio | registro con la siguiente hipótesis |
 
 Un solo anuncio atraviesa los módulos 1 a 6 (el proyecto-hilo). Al final, la carpeta `anuncios/` del alumno
-es el portafolio del curso. Formato: ARCKHé AI `/formato-curso-v2`. Proveedor de las demostraciones: Agnes.
+es el portafolio del curso. Formato: ARCKHÉ AI `/formato-curso-v2`. Proveedor de las demostraciones: Agnes.
 
 ## 10. Avisos honestos
 
@@ -290,7 +290,7 @@ es el portafolio del curso. Formato: ARCKHé AI `/formato-curso-v2`. Proveedor d
 ## 11. Origen y adaptación
 
 El método viene de un minicurso en español sobre anuncios con video IA. Esta versión fue traducida
-y adaptada al ecosistema ARCKHé AI:
+y adaptada al ecosistema ARCKHÉ AI:
 
 - portugués de Brasil en los textos y los prompts (con una instrucción negativa contra la deriva de acento);
 - Biblioteca de Anuncios con BR como país predeterminado;
@@ -302,4 +302,4 @@ y adaptada al ecosistema ARCKHé AI:
 - se eliminaron las referencias a la fuente, las anécdotas con fecha y los números de cuentas ajenas; los valores que
   quedan son de referencia y deben validarse con datos propios.
 
-Proyecto de investigación y educación de ARCKHé AI.
+Proyecto de investigación y educación de ARCKHÉ AI.

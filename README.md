@@ -1,3 +1,5 @@
+[![arckhe-anunciostop — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-anunciostop/)
+
 # Anúncios Top com IA
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
@@ -17,13 +19,13 @@ cada uma faz **uma** coisa e deixa um documento escrito pra seguinte.
 dirigir o plano e auditar antes de publicar. Por isso o sistema continua valendo quando o modelo
 da moda mudar.
 
-- Guia de uso: `guia/index.html` (publicado em `https://linnoff88-dev.github.io/anunciostop/guia/`)
+- Guia de uso: `guia/index.html` (publicado em `https://linnoff88-dev.github.io/arckhe-anunciostop/guia/`)
 - Download das skills: [`anuncios-top-skills.zip`](anuncios-top-skills.zip)
 - Plano do curso: [`PLANO-CURSO.md`](PLANO-CURSO.md)
 
 ---
 
-## índice
+## Índice
 
 1. [Instalação](#1-instalação)
 2. [O que mais você precisa](#2-o-que-mais-você-precisa)
@@ -125,7 +127,7 @@ variantes vivas (a Biblioteca não publica gasto nem CTR), processamento mecâni
 Whisper, análise de frames com subagentes, contexto do funil (a landing), síntese.
 
 O relatório termina com um bloco obrigatório: o que é transplantável, o que com cuidado, e o que
-NãO se copia. Copia-se a estrutura, nunca a mentira.
+NÃO se copia. Copia-se a estrutura, nunca a mentira.
 
 Arquivos: `skills/espiona-ads/SKILL.md`, `references/prompt-subagente.md`, `scripts/extrai.js`,
 `scripts/processa.sh`.
@@ -171,7 +173,7 @@ Recebe o prompt (preflight) ou o MP4 gerado (postflight) e devolve uma única de
 faixa de tempo exata:
 
 ```
-DECISãO: EDITAR LOCALMENTE
+DECISÃO: EDITAR LOCALMENTE
 Porque: a identidade, o roteiro e o ritmo funcionam; só falha o produto entre 00:11–00:13.
 Ação: substituir o produto nessa faixa e preservar câmera, atuação, luz e áudio.
 Não tocar: hook, cara, timing, voz e CTA.
@@ -272,7 +274,7 @@ O plano completo está em [`PLANO-CURSO.md`](PLANO-CURSO.md). Resumo:
 | 6 | Publicar com cabeça e aprender com o quarto anúncio | registro com a próxima hipótese |
 
 Um único anúncio atravessa os módulos 1 a 6 (o projeto-fio). No fim, a pasta `anuncios/` do aluno
-é o portfólio do curso. Formato: ARCKHé AI `/formato-curso-v2`. Provedor das demonstrações: Agnes.
+é o portfólio do curso. Formato: ARCKHÉ AI `/formato-curso-v2`. Provedor das demonstrações: Agnes.
 
 ## 10. Avisos honestos
 
@@ -281,7 +283,7 @@ Um único anúncio atravessa os módulos 1 a 6 (o projeto-fio). No fim, a pasta 
 - **Vídeo com IA não ganha sempre.** Em venda direta a frio, gravação a câmera pode converter
   melhor que avatar. Onde a IA ganha de lavada é no que não dá pra filmar: cenários impossíveis,
   sátira, metáfora física, volume. Se alguém disser que avatar vende sozinho, peça o número.
-- **Cara ou voz de pessoa real só com permissão dela.** Nunca de terceiro. é o único limite das
+- **Cara ou voz de pessoa real só com permissão dela.** Nunca de terceiro. É o único limite das
   skills que não admite exceção.
 - **Não invente prova.** Nem depoimento, nem resultado, nem número. Sem prova, demonstração com o
   que existe.
@@ -289,7 +291,7 @@ Um único anúncio atravessa os módulos 1 a 6 (o projeto-fio). No fim, a pasta 
 ## 11. Origem e adaptação
 
 O método vem de um minicurso em espanhol sobre anúncios com vídeo IA. Esta versão foi traduzida
-e adaptada pro ecossistema ARCKHé AI:
+e adaptada pro ecossistema ARCKHÉ AI:
 
 - português do Brasil nos textos e nos prompts (com negativo contra deriva de sotaque);
 - Biblioteca de Anúncios com país padrão BR;
@@ -301,4 +303,4 @@ e adaptada pro ecossistema ARCKHé AI:
 - referências à fonte, anedotas datadas e números de conta alheia removidos; os valores que
   restaram são de referência, a validar com dados próprios.
 
-Projeto de pesquisa e educação do ARCKHé AI.
+Projeto de pesquisa e educação do ARCKHÉ AI.

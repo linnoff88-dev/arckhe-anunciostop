@@ -274,7 +274,7 @@ fonte não vieram no pacote; todos os exemplos serão produzidos pra este curso.
 
 ---
 
-## 5 · Adaptação Brasil / ARCKHé AI
+## 5 · Adaptação Brasil / ARCKHÉ AI
 
 Mudanças explícitas em relação ao material de origem:
 
@@ -304,7 +304,7 @@ Mudanças explícitas em relação ao material de origem:
 - Os MP4s de demonstração não vieram. Exemplos serão produzidos.
 - O auditor cita um script de checagem de prompt que não está no pacote. Ou se escreve, ou se tira
   a referência.
-- A skill de espionagem depende de um navegador integrado ao agente; no ARCKHé AI, mapear pra
+- A skill de espionagem depende de um navegador integrado ao agente; no ARCKHÉ AI, mapear pra
   `agent-browser` ou pra extensão do Chrome.
 - A skill de montagem foi feita pra um ffmpeg sem libass; conferir o ffmpeg do aluno e oferecer os
   dois caminhos.
@@ -320,7 +320,7 @@ Mudanças explícitas em relação ao material de origem:
 
 **Próximos passos, em ordem:**
 1. Traduzir e adaptar as 4 skills pra PT-BR (é o material do módulo 0 e a base das demos). As
-   frases de doutrina do texto de origem são reescritas na voz ARCKHé AI, não só traduzidas.
+   frases de doutrina do texto de origem são reescritas na voz ARCKHÉ AI, não só traduzidas.
 2. Produzir os exemplos do projeto-fio.
 3. Montar o curso no formato escolhido.
 4. Guia do projeto (`guia/index.html`) e publicação no portal.

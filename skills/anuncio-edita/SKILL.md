@@ -49,7 +49,7 @@ ffmpeg -hide_banner -filters | grep -E ' (subtitles|ass|drawtext) '
 - **Não tem (builds mínimos, alguns Macs):** a via `overlay-fallback/`. Fonte via variável
   `CAPTION_FONT`; cor da palavra-chave via `KEYWORD_COLOR` (vem da ficha de marca).
 
-Voz: quando um remendo de palavra ou a locução inteira vêm de voz clonada, o padrão ARCKHé AI é o
+Voz: quando um remendo de palavra ou a locução inteira vêm de voz clonada, o padrão ARCKHÉ AI é o
 **arckhevox** (engine `chatterbox`, voz da ficha do apresentador). ElevenLabs só se a ficha disser.
 
 ## F0 · Ingestão e diagnóstico

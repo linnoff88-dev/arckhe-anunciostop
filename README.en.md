@@ -17,7 +17,7 @@ each one does **one** thing and leaves a document for the next.
 directing the shot, and auditing before publishing. That's why the system remains useful when the
 latest model changes.
 
-- User guide: `guia/index.html` (published at `https://linnoff88-dev.github.io/anunciostop/guia/en/`)
+- User guide: `guia/index.html` (published at `https://linnoff88-dev.github.io/arckhe-anunciostop/guia/en/`)
 - Download the skills: [`anuncios-top-skills.zip`](anuncios-top-skills.zip)
 - Course plan: [`PLANO-CURSO.md`](PLANO-CURSO.md)
 
@@ -230,7 +230,7 @@ anuncios/
 ## 8. Repository structure
 
 ```
-anunciostop/
+arckhe-anunciostop/
 ├── README.md                    this documentation
 ├── PLANO-CURSO.md               complete course plan (7 modules, through-line project, adaptations)
 ├── anuncios-top-skills.zip      the 4 skills ready to download
@@ -260,7 +260,7 @@ The complete plan is in [`PLANO-CURSO.md`](PLANO-CURSO.md). Summary:
 | 6 | Publish thoughtfully and learn from the fourth ad | log with the next hypothesis |
 
 A single ad goes through Modules 1 to 6 (the through-line project). At the end, the student's `anuncios/` folder
-is the course portfolio. Format: ARCKHé AI `/formato-curso-v2`. Demo provider: Agnes.
+is the course portfolio. Format: ARCKHÉ AI `/formato-curso-v2`. Demo provider: Agnes.
 
 ## 10. Honest caveats
 
@@ -277,7 +277,7 @@ is the course portfolio. Format: ARCKHé AI `/formato-curso-v2`. Demo provider: 
 ## 11. Origin and adaptation
 
 The method comes from a mini-course in Spanish about AI video ads. This version was translated
-and adapted for the ARCKHé AI ecosystem:
+and adapted for the ARCKHÉ AI ecosystem:
 
 - Brazilian Portuguese in the text and prompts (with a negative prompt against accent drift);
 - Ad Library with BR as the default country;
@@ -289,4 +289,4 @@ and adapted for the ARCKHé AI ecosystem:
 - references to the source, dated anecdotes, and someone else's account numbers removed; the
   remaining values are reference values to validate with your own data.
 
-ARCKHé AI research and education project.
+ARCKHÉ AI research and education project.
