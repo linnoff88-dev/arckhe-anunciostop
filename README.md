@@ -1,4 +1,4 @@
-[![arckhe-anunciostop — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-anunciostop/guia/)
+[![arckhe-anunciostop — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-anunciostop/guia/index.html)
 
 # Anúncios Top com IA
 
