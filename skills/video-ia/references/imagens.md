@@ -9,7 +9,7 @@
 - Como se monta um prompt de imagem
 - 🔴 Tudo que tem que sair EXATO se assa em imagem, não se pede ao vídeo
 - O produto no plano
-- Via animada ou de carckhe
+- Via animada ou de cinema
 
 ## Quando precisa de imagem, e quando não
 
@@ -18,7 +18,7 @@ necessárias em três casos, e nos demais são um passo a mais que custa dinheir
 
 | Caso | Pra quê |
 |---|---|
-| **Fluxo primeiro/último frame** | Controle real do movimento nos clipes animados ou de carckhe |
+| **Fluxo primeiro/último frame** | Controle real do movimento nos clipes animados ou de cinema |
 | **Referência de identidade** | Que a mesma pessoa apareça igual em todos os clipes |
 | **Validar o ângulo barato** | Um anúncio com imagem fixa + voz off já diz se o gancho funciona |
 
@@ -61,7 +61,7 @@ restrições. Essa hierarquia coloca o importante onde o modelo pesa mais.
 - **Restrições no fim**: sem texto, sem marca d'água, sem deformações, sem mãos estranhas.
 
 ⚠️ **Nunca peça «hiper-realista», «fotorrealista», «8K» nem «render» num UGC.** Empurram o modelo
-pra estética publicitária. é o mesmo erro de aplicar o prefixo de carckhe a um talking-head; ver
+pra estética publicitária. é o mesmo erro de aplicar o prefixo de cinema a um talking-head; ver
 `estilos.md`. Peça uma foto de celular e descreva as condições de uma foto de celular.
 
 ### Mudanças sem perder a pessoa
@@ -189,7 +189,7 @@ comunidade se compõe com a captura real, nunca se gera.
 
 ---
 
-## Via animada ou de carckhe
+## Via animada ou de cinema
 
 ### A metáfora visual
 

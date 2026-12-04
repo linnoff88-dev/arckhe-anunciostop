@@ -104,10 +104,10 @@ orçamento pequeno, um anúncio que começa descartando gente sai caro.
 | # | Mecanismo | Como funciona | Modos onde vai bem |
 |---|---|---|---|
 | 1 | **Macro sem contexto** | Um detalhe enorme que não se entende até um segundo depois: um olho, um botão, uma gota. O espectador fica pra descobrir o que está olhando | Todos. O mais fácil de gerar bem |
-| 2 | **Som antes da voz** | Um clique, um golpe, um tilintar. O áudio entra ANTES da palavra e obriga a olhar | ASMR, objeto que fala, detalhe, carckhe |
+| 2 | **Som antes da voz** | Um clique, um golpe, um tilintar. O áudio entra ANTES da palavra e obriga a olhar | ASMR, objeto que fala, detalhe, cinema |
 | 3 | **Ação interrompida** | Alguém já está no meio de algo quando o vídeo começa. Nunca se vê nada começar: você cai dentro | UGC, mini-ficção, entrevista de rua |
 | 4 | **O erro do espectador, recriado** | Descreve-se ele fazendo papel de bobo, com detalhe vergonhosamente específico. Funciona porque ele se reconhece antes de se defender | UGC, confessional, absurdo |
-| 5 | **Escala impossível no quadro** | Algo cujo tamanho não bate e precisa ser resolvido olhando: dez cópias da mesma pessoa, uma parede infinita | Escala, carckhe. é o que mais justifica gerar |
+| 5 | **Escala impossível no quadro** | Algo cujo tamanho não bate e precisa ser resolvido olhando: dez cópias da mesma pessoa, uma parede infinita | Escala, cinema. é o que mais justifica gerar |
 | 6 | **Pergunta que só pode acontecer com ele** | Filtro por jargão ou por tarefa exata. Quem não é o público vai embora, e quem é fica fisgado | Público técnico ou muito definido |
 
 **As duas combinações que melhor funcionam:** 1+2 (macro com som) e 3+4 (a ação interrompida

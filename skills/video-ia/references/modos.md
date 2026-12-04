@@ -22,7 +22,7 @@ proibido. **Todos se propõem.** Quem pede o vídeo decide o que se produz.
 
 **Mensagem → mecanismo → modo.** Nessa ordem e nunca ao contrário.
 
-⚠️ **Começar pelo modo é o erro caro.** «Vamos fazer um de carckhe» produz um vídeo bonito sem
+⚠️ **Começar pelo modo é o erro caro.** «Vamos fazer um de cinema» produz um vídeo bonito sem
 mecanismo, que é exatamente o perfil do anúncio que morre em uma semana. O modo não persuade:
 **veste** o mecanismo que persuade.
 
@@ -56,7 +56,7 @@ mecanismo, que é exatamente o perfil do anúncio que morre em uma semana. O mod
 | **POV impossível** | Câmera em primeira pessoa onde não cabe uma câmera |
 | **Transformação impossível** | Algo vira outra coisa sem corte |
 | **Absurdo / sátira** | A lógica do mercado levada ao ridículo, a sério |
-| **Carckhe puro** | O plano que uma filmagem normal não pode pagar |
+| **Cinema puro** | O plano que uma filmagem normal não pode pagar |
 | **Analogia literal** | A expressão feita, filmada ao pé da letra |
 | **Produto herói** | O produto sozinho, em primeiro plano, com luz e materiais de catálogo |
 | **Detalhe artesanal** | Mãos trabalhando, o gesto preciso, muito de perto |
@@ -137,7 +137,7 @@ Uma cena curta com emoção de verdade: alguém recebe uma notícia, desiste, de
 A ideia abstrata vira um objeto ou fenômeno gigante. Dez cópias da mesma pessoa. Uma montanha de
 papéis. Um quarto que inunda.
 - **Mecanismos:** sinal custoso · distinção · compreensão instantânea de algo abstrato
-- **Textura:** carckhe
+- **Textura:** cinema
 - **Olho em:** em vertical 9:16 a escala se lê **pra cima e pro fundo**, nunca pros lados. E precisa
   de uma silhueta humana no quadro como referência de tamanho, ou não impressiona
 - **Semente:** *um só movimento de câmera contínuo revelando a escala, silhueta humana em primeiro plano pra dar medida*
@@ -203,11 +203,11 @@ Pega-se a lógica do mercado ou do problema e leva-se ao ridículo, a sério e s
 - **Olho em:** tecnicamente é fácil; **de marca é arriscado.** O absurdo leva o tom junto. Dizer o
   risco ao propor
 
-### Carckhe puro
+### Cinema puro
 Um plano que uma filmagem normal não pode pagar: grua impossível, multidão, locação que não
 existe, um plano-sequência de vinte segundos.
 - **Mecanismos:** sinal custoso («se gastaram isso, algo têm») · distinção
-- **Olho em:** **o carckhe argumenta; a demonstração demonstra.** Quase nunca deveria ser o vídeo
+- **Olho em:** **o cinema argumenta; a demonstração demonstra.** Quase nunca deveria ser o vídeo
   inteiro. A combinação que respeita as duas coisas: **metáfora gerada no gancho, demonstração no corpo**
 
 ### Analogia literal
@@ -288,7 +288,7 @@ conceito. A pergunta é uma: **este mecanismo pode se reabrir depois de ter fech
 |---|---|---|
 | 🟢 **Alonga bem** | Demonstração · documentário de dados · tour · UGC · depoimento · entrevista de rua · diálogo a dois · detalhe artesanal | São **acumulativos**: sempre há mais uma coisa pra mostrar, mais um dado, outro entrevistado. Reabrir é natural |
 | 🟡 **Alonga com cuidado** | Mini-drama · objeto que fala · mundo alterado · absurdo · mascote | Aguentam um segundo movimento se a cena dá pra outra situação. Se a piada já foi contada, não |
-| 🔴 **Não alonga: se precisar de 60 s, é outro roteiro** | Metáfora em escala impossível · transformação impossível · analogia literal · ASMR · carckhe de uma só revelação | São de **revelação única**. Quando a metáfora pousou, não há nada pra «seguir contando», e esticar desativa |
+| 🔴 **Não alonga: se precisar de 60 s, é outro roteiro** | Metáfora em escala impossível · transformação impossível · analogia literal · ASMR · cinema de uma só revelação | São de **revelação única**. Quando a metáfora pousou, não há nada pra «seguir contando», e esticar desativa |
 
 **E a saída pra fila vermelha:** a versão de 60 s **contém** a de 30 como primeiro movimento e se
 escreve do zero em duas passadas, com o `[Scene Lock]` idêntico. Mais trabalho, e honesto. O que
@@ -308,7 +308,7 @@ A versão curta, pra não ter que reler o catálogo inteiro antes de olhar um cl
 | Produto herói | Que o produto seja **o que o cliente recebe** |
 | Detalhe artesanal | As mãos: dedos, articulações, contato com o objeto |
 | Mini-drama, diálogo a dois | Que a emoção esteja no corpo e o lip-sync aguente os turnos |
-| Escala, carckhe, POV | Que a escala se leia no quadro, com referência humana |
+| Escala, cinema, POV | Que a escala se leia no quadro, com referência humana |
 | Mundo alterado, mascote | Que o material e o personagem não mudem entre planos |
 | ASMR | Que seja um só gesto e o som mande |
 | Transformação | Que seja uma transformação e não um fade |
@@ -333,19 +333,19 @@ alterado · Entrevista de rua** (onde o humor vem da resposta).
 ## Modo × textura · são eixos diferentes
 
 A textura de imagem se escolhe em `estilos.md` e **se cola inteira, sem misturar**. Um mesmo modo
-pode ser filmado com textura de celular ou de carckhe.
+pode ser filmado com textura de celular ou de cinema.
 
-| | UGC de celular | Mini-ficção | Carckhe | Estilizado |
+| | UGC de celular | Mini-ficção | Cinema | Estilizado |
 |---|---|---|---|---|
 | UGC · depoimento · confessional | ✅ O natural | — | ⚠️ Contradiz o registro | — |
 | Demonstração · documentário | ✅ | ⚠️ | ⚠️ Desnecessário | ✅ Se é explicativo |
 | Entrevista de rua | ✅ O natural | ✅ | — | — |
 | Diálogo a dois · mini-drama | ✅ | ✅ O natural | ✅ | — |
 | Objeto · mascote | ⚠️ Caseiro | ✅ | ✅ | ✅ O natural |
-| Escala · carckhe · POV · ASMR | ❌ Não cabe | ⚠️ | ✅ O natural | ⚠️ |
+| Escala · cinema · POV · ASMR | ❌ Não cabe | ⚠️ | ✅ O natural | ⚠️ |
 | Produto herói · detalhe | — | ✅ | ✅ O natural | ⚠️ |
 | Absurdo · analogia literal | ✅ | ✅ O natural | ✅ | ✅ |
 | Letreiro em cena | ✅ | ✅ | ✅ | ✅ |
 
-⚠️ **O erro clássico:** aplicar o prefixo de carckhe («8K, fotorrealista, carckhetográfico») a um
+⚠️ **O erro clássico:** aplicar o prefixo de cinema («8K, fotorrealista, cinematográfico») a um
 UGC. Sai um comercial de carro, e perde-se justamente o que fazia o UGC converter.

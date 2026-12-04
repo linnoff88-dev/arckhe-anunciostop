@@ -194,7 +194,7 @@ Escolher conforme o brief:
 - produto: controle, precisão e materiais;
 - ficção: cobertura e atuação;
 - documentário: observação e continuidade;
-- carckhe: escala e movimento motivado;
+- cinema: escala e movimento motivado;
 - peça gráfica: composição e timing.
 
 Uma câmera estável é válida. Música é válida se faz parte do brief e a interface suporta.

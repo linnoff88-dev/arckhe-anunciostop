@@ -42,7 +42,7 @@ usada duas vezes.
 | Dial | O que é | Onde vai |
 |---|---|---|
 | **Look / grade** | Cor, luz, clima | Na locação e no prompt do vídeo. **Nunca** num asset de identidade |
-| **Textura / estilo** | O meio: celular, mini-ficção, carckhe, 3D, anime | Em **tudo**: cada asset, cada plate e o vídeo, com a mesma frase literal. é identidade, não clima |
+| **Textura / estilo** | O meio: celular, mini-ficção, cinema, 3D, anime | Em **tudo**: cada asset, cada plate e o vídeo, com a mesma frase literal. é identidade, não clima |
 
 Uma folha fotorrealista não pode virar um personagem de cel-shading: a textura viaja com tudo. O
 grading não viaja com nada que seja identidade. → `estilos.md`

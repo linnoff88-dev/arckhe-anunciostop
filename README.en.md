@@ -133,7 +133,7 @@ The heart of the system. Five steps, no skipping:
    should think when they finish watching, what proof exists, and what can't be said. Nothing technical yet.
 3. **The menu of ten.** Ten concepts with ten different mechanisms, each with a scene in prose,
    cold open, mini-script with exact lines and timing, where the offer goes, pacing, and risk. Default:
-   3 UGC, 3 mini-fiction, 2 demonstrations, 2 carckhe. After the menu, STOP and ask which ones to develop.
+   3 UGC, 3 mini-fiction, 2 demonstrations, 2 cinema. After the menu, STOP and ask which ones to develop.
 4. **The technical details, only for the chosen concepts.** Duration, who appears (five identity paths), proposed pacing, platform, language, and what materials already exist.
 5. **One Markdown file per video**, with four fixed sections: images to create beforehand, script to read aloud, what to upload and in what order, prompts to copy and paste.
 
@@ -143,10 +143,10 @@ What the skill knows, in its references:
 |---|---|
 | `entrevista.md` | The two question blocks and why they aren't combined |
 | `menu.md` | How to build the menu of ten and the seven rules |
-| `modos.md` | Catalog of 21 modes (UGC, testimonial, demonstration, street interview, talking object, mascot, impossible scale, POV, absurdity, pure carckhe, on-screen lettering…) and what to watch for in each |
+| `modos.md` | Catalog of 21 modes (UGC, testimonial, demonstration, street interview, talking object, mascot, impossible scale, POV, absurdity, pure cinema, on-screen lettering…) and what to watch for in each |
 | `cold-open.md` | The first three seconds: doctrine, six mechanisms, seven-question test, anti-patterns |
 | `ritmo.md` | Pacing levels, word budget per track, interface limit, pacing patterns, architectures |
-| `estilos.md` | Four texture blocks (phone-shot UGC, mini-fiction, carckhe, stylized); choose one and paste it in full |
+| `estilos.md` | Four texture blocks (phone-shot UGC, mini-fiction, cinema, stylized); choose one and paste it in full |
 | `identidade-e-voz.md` | The five paths: invented character, real person with references, photo + audio, voiceover, record and transform |
 | `apresentador.md` | Presenter sheet across seven dimensions: the same face in every ad |
 | `referencias-de-identidade.md` | The three reference images of a real person and prompts to generate them |

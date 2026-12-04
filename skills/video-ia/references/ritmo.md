@@ -33,15 +33,15 @@ motivo não acrescenta ritmo.
 
 | Trilho | Palavras por minuto | Por quê |
 |---|---|---|
-| **Voz off de carckhe** | **126-160 ppm** | A imagem tem que respirar. Metade de um talking-head |
+| **Voz off de cinema** | **126-160 ppm** | A imagem tem que respirar. Metade de um talking-head |
 | **Mini-ficção · diálogo a dois** | **150-190 ppm** | Turnos curtos com micro-pausas entre falas. A pausa é atuação, não buraco |
 | **UGC · talking-head · confessional** | **200-240 ppm** | Não há nada pra olhar: a voz preenche tudo |
-| **Demonstração com apresentador** | **150-160 ppm** | Um apresentador cercado de interface diegética e objetos **não é talking-head**: a imagem carrega o tempo e a voz desce a ritmo de carckhe |
+| **Demonstração com apresentador** | **150-160 ppm** | Um apresentador cercado de interface diegética e objetos **não é talking-head**: a imagem carrega o tempo e a voz desce a ritmo de cinema |
 | **Entrevista de rua · listas · acumulação** | **220-250 ppm** | O mecanismo é a avalanche |
 
 Em palavras absolutas, com o trilho já decidido:
 
-| Duração | Voz off de carckhe | Mini-ficção | UGC / talking-head |
+| Duração | Voz off de cinema | Mini-ficção | UGC / talking-head |
 |---|---:|---:|---:|
 | **15 s** | 32-40 | 38-48 | 50-60 |
 | **30 s** | 63-80 | 75-95 | **100-120** |
@@ -79,7 +79,7 @@ Buscar **zero tempo morto, não zero silêncio**. Uma pausa vale se sustenta atu
 ou som.
 
 Em **UGC, dinâmico e frenético não se metem pausas sem conteúdo**: o buraco se preenche com
-diálogo, planos ou golpes de som. Em **carckhe sim**, mesmo que o ritmo seja dinâmico: uma maré
+diálogo, planos ou golpes de som. Em **cinema sim**, mesmo que o ritmo seja dinâmico: uma maré
 subindo, um corredor infinito, objetos chegando um a um; falar em cima estraga.
 
 | | |

@@ -165,7 +165,7 @@ roteiro importa mais que a imagem. é a mais barata de acertar e a que menos sur
 ## VIA D · Voz off
 
 **Não significa «não aparece ninguém»: significa quem narra.** Pode se combinar com as demais; de
-fato é a combinação que melhor tem funcionado: **narração em voz off sobre imagem de carckhe, e a
+fato é a combinação que melhor tem funcionado: **narração em voz off sobre imagem de cinema, e a
 cara real aparecendo no arremate.**
 
 Ninguém mexe a boca *nas falas da voz off*.
@@ -181,10 +181,10 @@ clonada) ou gravada, e se monta em cima no `/anuncio-edita`.
 - A voz sai do bloco de timbre, ou se grava/sintetiza e se monta em cima.
 - **Se o usuário grava e se monta depois** (a via que melhor tem funcionado): o vídeo se gera
   **sem diálogo** (só ambiente e efeitos, e assim se diz no bloco [AUDIO]), o roteiro vai no bloco
-  2 do arquivo pra ele ler, e o orçamento de palavras é o de **voz off de carckhe (126-160 ppm)**.
+  2 do arquivo pra ele ler, e o orçamento de palavras é o de **voz off de cinema (126-160 ppm)**.
 - 🟢 **Combinável:** pode aparecer uma cara real no quadro sem falar. Declara-se **em que plano
   aparece e se olha pra lente**, porque esse olhar costuma ser o arremate do vídeo.
-- **é a via natural** do carckhe, da metáfora, do POV, do ASMR, da demonstração, do produto herói e
+- **é a via natural** do cinema, da metáfora, do POV, do ASMR, da demonstração, do produto herói e
   do detalhe artesanal.
 
 ⚠️ Se o roteiro **precisa** que se veja alguém dizendo a câmera (depoimento, confessional), a voz
@@ -217,7 +217,7 @@ vende o negócio é que ensina uma pessoa concreta, o anúncio não pode ser con
 | Uma pessoa concreta num plano impossível: escala, clones, VFX | **B** |
 | Uma pessoa concreta da equipe falando a câmera e ponto | **C** |
 | 🟢 **Uma pessoa concreta da equipe, com a voz DELA, numa cena que não existe** | **E** |
-| Carckhe, metáfora, escala, POV, ASMR, objeto, mascote | **D**, e a cara real no arremate |
+| Cinema, metáfora, escala, POV, ASMR, objeto, mascote | **D**, e a cara real no arremate |
 | Demonstração de produto | **D** |
 | Máxima qualidade de imagem com o mínimo risco | **D** ou **E** |
 | Custo zero, na Agnes | **D** (única via que a Agnes suporta) |

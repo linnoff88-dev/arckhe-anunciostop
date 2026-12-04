@@ -29,7 +29,7 @@
   prompt; acrescentar zoom digital em cima duplica o gesto e amolece a imagem.
 - **Transições** (varreduras, glitch, flash branco): o corte seco em silêncio é a casa.
 - **Emojis, stickers, setas**: registro UGC-documental, não YouTube 2019.
-- **Filtros de look** («carckhetic teal&orange»): matam o realismo de celular que o prompt construiu.
+- **Filtros de look** («cinematic teal&orange»): matam o realismo de celular que o prompt construiu.
 - **Velocidade variável / speed ramps**: delatam edição sobre material que finge ser um plano real.
 
 ## O teste final do editor

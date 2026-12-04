@@ -141,7 +141,7 @@ O coração do sistema. Cinco passos, sem pular:
    que pensar ao terminar, que prova existe, o que não se pode dizer. Nada técnico ainda.
 3. **O menu de dez.** Dez conceitos com dez mecanismos diferentes, cada um com a cena em prosa,
    cold open, mini-roteiro com frases literais e tempo, onde vai a oferta, ritmo e risco. Padrão:
-   3 UGC, 3 mini-ficção, 2 demonstração, 2 carckhe. Depois do menu, PARA e pergunta quais desenvolver.
+   3 UGC, 3 mini-ficção, 2 demonstração, 2 cinema. Depois do menu, PARA e pergunta quais desenvolver.
 4. **O técnico, só dos escolhidos.** Duração, quem aparece (cinco vias de identidade), ritmo
    proposto, plataforma, idioma, e que material já existe.
 5. **Um Markdown por vídeo**, com quatro blocos fixos: imagens a criar antes, roteiro pra ler em
@@ -153,10 +153,10 @@ O que a skill sabe, nas referências:
 |---|---|
 | `entrevista.md` | Os dois blocos de perguntas e por que não se misturam |
 | `menu.md` | Como se constrói o menu de dez e as sete regras |
-| `modos.md` | Catálogo de 21 modos (UGC, depoimento, demonstração, entrevista de rua, objeto que fala, mascote, escala impossível, POV, absurdo, carckhe puro, letreiro em cena…) e o que vigiar em cada um |
+| `modos.md` | Catálogo de 21 modos (UGC, depoimento, demonstração, entrevista de rua, objeto que fala, mascote, escala impossível, POV, absurdo, cinema puro, letreiro em cena…) e o que vigiar em cada um |
 | `cold-open.md` | Os três primeiros segundos: doutrina, seis mecanismos, teste de sete perguntas, anti-padrões |
 | `ritmo.md` | Níveis de ritmo, orçamento de palavras por trilho, teto da interface, forma do ritmo, arquiteturas |
-| `estilos.md` | Quatro blocos de textura (UGC de celular, mini-ficção, carckhe, estilizado); escolhe um e cola inteiro |
+| `estilos.md` | Quatro blocos de textura (UGC de celular, mini-ficção, cinema, estilizado); escolhe um e cola inteiro |
 | `identidade-e-voz.md` | As cinco vias: personagem inventado, cara real com referências, foto + áudio, voz off, gravar e transformar |
 | `apresentador.md` | Ficha de apresentador em sete dimensões: a mesma cara em todos os anúncios |
 | `referencias-de-identidade.md` | As três imagens de referência de uma pessoa real e os prompts pra gerá-las |

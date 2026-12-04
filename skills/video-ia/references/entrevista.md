@@ -64,7 +64,7 @@ vaga precisa conseguir seguir.
 
 ## E mais uma pergunta, só se precisar
 
-- Se a ideia que trazem já é um modo concreto («quero um de carckhe»): *«te prendo a esse modo ou
+- Se a ideia que trazem já é um modo concreto («quero um de cinema»): *«te prendo a esse modo ou
   coloco como um dos dez e te mostro alternativas?»*
 - Se há um vídeo de referência que eles gostam: peça. Uma referência economiza três perguntas.
 

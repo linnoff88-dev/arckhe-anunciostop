@@ -151,6 +151,6 @@ no text, no watermark, no extra limbs, no second face, no duplicate person, no f
 - [ ] `num_frames` respeita 8n+1 e o teto do tier (481 em 720p); duração total = soma dos clipes.
 - [ ] Fila respeita 5 req/min (limite medido: 6); retry com backoff nos 503.
 - [ ] Voz sintetizada (arckhevox) ou gravada, com o roteiro no bloco 2 do dossiê, no orçamento de
-      **voz off de carckhe (126-160 ppm)**.
+      **voz off de cinema (126-160 ppm)**.
 - [ ] Arquivo real conferido com ffprobe (resolução e duração), não o JSON da resposta.
 - [ ] Último frame de cada clipe extraído do MP4 (não print) pra ser o A do seguinte.

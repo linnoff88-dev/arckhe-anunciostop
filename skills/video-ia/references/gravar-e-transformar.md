@@ -105,7 +105,7 @@ everything he does are unchanged.
 |---|---|
 | O apresentador dizendo algo a câmera num lugar impossível | 🟢 **Gravar e transformar.** Sua cara, sua voz, sua boca |
 | Um plano que precisa de oito cópias dele, ou escala impossível | Cara real com as três referências (via B). Aqui o bruto não pode te dar oito corpos |
-| Carckhe sem ninguém no quadro, com narração | Voz off. → `identidade-e-voz.md` |
+| Cinema sem ninguém no quadro, com narração | Voz off. → `identidade-e-voz.md` |
 | Um gesto ou coreografia que ele não vai gravar | Personagem inventado |
 | Talking-head puro, sem cena que valha a pena mudar | **Nenhuma: que ele grave e publique.** Transformar um talking-head em outro talking-head é gastar uma geração à toa |
 

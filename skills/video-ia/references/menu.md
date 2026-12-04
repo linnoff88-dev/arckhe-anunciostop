@@ -77,7 +77,7 @@ estão distribuídos em partes iguais:
 | **UGC**: selfie, confessional, depoimento com personagens que o próprio modelo inventa | **3** |
 | **Mini-ficção**: mini-drama, diálogo a dois, absurdo, analogia literal, mundo alterado | **3** |
 | **Demonstração**: mostrar a coisa funcionando | **2**, e é cota, não opção |
-| **Carckhe**: escala, metáfora, POV, plano impossível | **2** |
+| **Cinema**: escala, metáfora, POV, plano impossível | **2** |
 
 **Por quê:** as caras que o modelo inventa saem extremamente naturais e sem referências; a
 demonstração é o que melhor converte; e o caro de gerar não é o que melhor vende.

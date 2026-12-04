@@ -113,12 +113,12 @@ escolher um conceito antes de escrever qualquer prompt.
   segmento); o que a pessoa tem que PENSAR ao terminar; que prova existe; o que NãO se pode dizer.
 - Sem prova, não se usa depoimento: usa-se demonstração com o que existe.
 - **Mensagem → mecanismo → modo**, nessa ordem. Começar pelo modo é o erro caro: "vamos fazer um de
-  carckhe" produz um vídeo bonito sem mecanismo.
+  cinema" produz um vídeo bonito sem mecanismo.
 - O catálogo de 21 modos (UGC selfie, depoimento, demonstração, entrevista de rua, confessional,
   documentário de dados, diálogo a dois, mini-drama, metáfora de escala impossível, objeto que fala,
-  mascote, mundo alterado, ASMR, POV impossível, transformação impossível, absurdo, carckhe puro,
+  mascote, mundo alterado, ASMR, POV impossível, transformação impossível, absurdo, cinema puro,
   analogia literal, produto herói, detalhe artesanal, letreiro em cena) e o que vigiar em cada um.
-- A distribuição padrão do menu: 3 UGC · 3 mini-ficção · 2 demonstração · 2 carckhe, e por quê
+- A distribuição padrão do menu: 3 UGC · 3 mini-ficção · 2 demonstração · 2 cinema, e por quê
   (as caras inventadas saem naturais; demonstração é o que mais converte; o caro de gerar não é o
   que mais vende). Quebra-se assim que o aluno pedir.
 - A ficha de cada conceito: nome dizível em voz alta, a cena em prosa, cold open, onde vai a oferta,
@@ -155,13 +155,13 @@ que ela não precisa.
 - A ficha de apresentador (sete dimensões) e as três referências de identidade: close, folha de
   personagem, rosto + corpo inteiro. A prova de cinco segundos antes de gastar na peça.
 - **Ritmo:** frequência de informação, não número de cortes. Os quatro níveis (frenético, dinâmico,
-  medido, contemplativo). Orçamento de palavras por trilha (voz off de carckhe, mini-ficção, UGC,
+  medido, contemplativo). Orçamento de palavras por trilha (voz off de cinema, mini-ficção, UGC,
   demonstração com apresentador, lista). Teto da interface ≠ orçamento editorial: quando não cabe,
   sobe a duração ou parte em módulos, nunca corta o roteiro.
 - A forma do ritmo: abertura rápida, uma rajada na virada, um ou dois planos sustentados com
   movimento interno, um plano-assinatura. Metrônomo não retém.
-- **Textura:** quatro blocos (UGC de celular, mini-ficção, carckhe, estilizado). Escolhe um, cola
-  inteiro, nunca mistura. O erro clássico: prefixo de carckhe num UGC vira anúncio de carro.
+- **Textura:** quatro blocos (UGC de celular, mini-ficção, cinema, estilizado). Escolhe um, cola
+  inteiro, nunca mistura. O erro clássico: prefixo de cinema num UGC vira anúncio de carro.
   Cores nomeadas em positivo. Look derivado do assunto, não herdado do projeto anterior.
 - Dirigir o plano: geografia declarada, atuação traduzida em ação observável, câmera com motivo,
   movimento escrito como resultado visível e não como jargão, escala como lock.
