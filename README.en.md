@@ -17,7 +17,7 @@ each one does **one** thing and leaves a document for the next.
 directing the shot, and auditing before publishing. That's why the system remains useful when the
 latest model changes.
 
-- User guide: `guia/index.html` (published at `https://linnoff88-dev.github.io/arckhe-anunciostop/guia/en/`)
+- User guide: `guia/index.html` (published at `https://linnoff88-dev.github.io/arckhe-anunciostop/guia/en/)
 - Download the skills: [`anuncios-top-skills.zip`](anuncios-top-skills.zip)
 - Course plan: [`PLANO-CURSO.md`](PLANO-CURSO.md)
 

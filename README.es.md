@@ -17,7 +17,7 @@ cada una hace **una** cosa y deja un documento escrito para la siguiente.
 dirigir el plano y auditar antes de publicar. Por eso el sistema sigue siendo útil cuando cambie
 el modelo de moda.
 
-- Guía de uso: `guia/index.html` (publicada en `https://linnoff88-dev.github.io/arckhe-anunciostop/guia/es/`)
+- Guía de uso: `guia/index.html` (publicada en `https://linnoff88-dev.github.io/arckhe-anunciostop/guia/es/)
 - Descarga de las skills: [`anuncios-top-skills.zip`](anuncios-top-skills.zip)
 - Plan del curso: [`PLANO-CURSO.md`](PLANO-CURSO.md)
 
